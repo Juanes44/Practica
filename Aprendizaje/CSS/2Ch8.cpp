@@ -1,0 +1,1 @@
+// No son iguales porque una variable es mayuscula y la otra minuscula

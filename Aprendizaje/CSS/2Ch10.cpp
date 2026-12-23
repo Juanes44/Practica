@@ -1,0 +1,1 @@
+//Both uses the same amount of memory
