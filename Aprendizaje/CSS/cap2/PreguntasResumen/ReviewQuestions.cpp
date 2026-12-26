@@ -93,9 +93,28 @@ D) −58710.23E-4
 25. T
 26. F
 
+27. 
+ int speed=20, time = 10;
+ distance = speed * time;
 
+28. 
+ float force = 172.5, area = 27.5;
+ preasure = force / area;
 
+29.
 
+ What's wrong with this program? 
+#include <iostream>
+using namespace std;
+int main(){
+ 
+ int a, b, c \\ Three integers
+ a = 3
+ b = 4
+ c = a + b
+ cout << "The value of c is: " << C;
+ return 0;
+}
 
 
 
