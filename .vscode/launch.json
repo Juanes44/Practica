@@ -34,8 +34,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Electronica/Programacion/Practica/Practica/Aprendizaje/CSS",
-      "program": "c:/Electronica/Programacion/Practica/Practica/Aprendizaje/CSS/build/Debug/outDebug",
+      "cwd": "c:/Electronica/Programacion/Practica/Practica/Pruebas",
+      "program": "c:/Electronica/Programacion/Practica/Practica/Pruebas/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
