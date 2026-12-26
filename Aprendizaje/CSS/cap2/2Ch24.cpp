@@ -1,0 +1,1 @@
+//70/3 is a integer division nd the value is 23

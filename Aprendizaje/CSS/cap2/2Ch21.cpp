@@ -1,0 +1,1 @@
+//On the left side is the variable name and on the right side is the value 
